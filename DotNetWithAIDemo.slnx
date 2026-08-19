@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="DotNetWithAIDemo/ChatAIDemo.csproj" />
+  <Project Path="Contracts/Contracts.csproj" />
+  <Project Path="Models/Models.csproj" />
+  <Project Path="ToolsCallingDemo/ToolsCallingDemo.csproj" />
+  <Project Path="ImplementaionServices/ImplementaionServices.csproj" />
+  <Project Path="RAGDemo/RAGDemo.csproj" />
+  <Project Path="TextToEmbeddingBothDemo/TextToEmbeddingBothDemo.csproj" />
+  <Project Path="WebAppAPIDemo/WebAppAPIDemo.csproj" />
+</Solution>
