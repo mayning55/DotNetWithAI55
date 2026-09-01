@@ -54,32 +54,32 @@ Chat · Tools Calling · RAG · 混合检索（Dense + Sparse） · Text-to-SQL 
 ---
 
 ## 📁 项目结构
-DotNetWithAI55/
-├── generator_sparse_vector.py # BGE-M3 稀疏向量生成服务
-├── 简单的调用Demo
-│ ├── DotNetWithAIDemo/ # ① 基础聊天 Demo（Chat + 缓存 + OTel + 流式）
-│ ├── ToolsCallingDemo/ # ② 工具调用 Demo（本地函数链式调用 + 参数补全）
-│ ├──RAGDemo/ # ③ RAG Demo（Qdrant 检索 + 上下文注入）
-│ ├──TextToEmbeddingBothDemo/ # ④ 混合检索 Demo（Dense + BGE-M3 Sparse）
-│ └──WebAppAPIDemo/ # ⑤ ASP.NET Core Web API 集成
-│
-├── Contracts/ # 接口契约层
-│ ├── ApplicationInterfaces/ # 应用层接口（IVectorSearchService 等）
-│ ├── LocalDBInterfaces/ # 本地数据库接口
-│ └── QdrantInterfaces/ # Qdrant 向量库接口（IQdrantHybridSearch 等）
-│
-├── ImplementaionServices/ # 实现层
-│ ├── LocalDBTools/ # 本地数据库工具（Schema 提取 / SQL 执行）
-│ ├── QdrantDBSearch/ # Qdrant 检索实现
-│ ├── ToolsCallingService/ # 工具调用服务（SQL 生成等）
-│ ├── VectorSearch/ # 向量化 / 向量搜索实现
-│ └── DemoConfigureServices.cs # 统一的 DI 服务注册入口
-│
-└── Models/ # 数据模型层
-├── DTOs/ # 通用 DTO
-├── LocalDBModels/ # 本地数据库模型
-├── OrderDemo/ # 订单演示模型
-├── EmbeddingRequest.cs # 嵌入请求
-├── SparseEmbeddingResponse.cs # 稀疏向量响应
-├── SearchResult.cs # 检索结果
-└── OperationResult.cs # 操作结果
+| 路径/名称 | 描述 |
+| :--- | :--- |
+| generator_sparse_vector.py | BGE-M3 稀疏向量生成服务 |
+| **简单的调用Demo/** | |
+| &nbsp;&nbsp;&nbsp;&nbsp;DotNetWithAIDemo/ | ① 基础聊天 Demo（Chat + 缓存 + OTel + 流式） |
+| &nbsp;&nbsp;&nbsp;&nbsp;ToolsCallingDemo/ | ② 工具调用 Demo（本地函数链式调用 + 参数补全） |
+| &nbsp;&nbsp;&nbsp;&nbsp;RAGDemo/ | ③ RAG Demo（Qdrant 检索 + 上下文注入） |
+| &nbsp;&nbsp;&nbsp;&nbsp;TextToEmbeddingBothDemo/ | ④ 混合检索 Demo（Dense + BGE-M3 Sparse） |
+| &nbsp;&nbsp;&nbsp;&nbsp;WebAppAPIDemo/ | ⑤ ASP.NET Core Web API 集成 |
+| **Contracts/** | 接口契约层 |
+| &nbsp;&nbsp;&nbsp;&nbsp;ApplicationInterfaces/ | 应用层接口（IVectorSearchService 等） |
+| &nbsp;&nbsp;&nbsp;&nbsp;LocalDBInterfaces/ | 本地数据库接口 |
+| &nbsp;&nbsp;&nbsp;&nbsp;QdrantInterfaces/ | Qdrant 向量库接口（IQdrantHybridSearch 等） |
+| **ImplementaionServices/** | 实现层 |
+| &nbsp;&nbsp;&nbsp;&nbsp;LocalDBTools/ | 本地数据库工具（Schema 提取 / SQL 执行） |
+| &nbsp;&nbsp;&nbsp;&nbsp;QdrantDBSearch/ | Qdrant 检索实现 |
+| &nbsp;&nbsp;&nbsp;&nbsp;ToolsCallingService/ | 工具调用服务（SQL 生成等） |
+| &nbsp;&nbsp;&nbsp;&nbsp;VectorSearch/ | 向量化 / 向量搜索实现 |
+| &nbsp;&nbsp;&nbsp;&nbsp;DemoConfigureServices.cs | 统一的 DI 服务注册入口 |
+| **Models/** | 数据模型层 |
+| &nbsp;&nbsp;&nbsp;&nbsp;DTOs/ | 通用 DTO |
+| &nbsp;&nbsp;&nbsp;&nbsp;LocalDBModels/ | 本地数据库模型 |
+| &nbsp;&nbsp;&nbsp;&nbsp;OrderDemo/ | 订单演示模型 |
+| &nbsp;&nbsp;&nbsp;&nbsp;EmbeddingRequest.cs | 嵌入请求 |
+| &nbsp;&nbsp;&nbsp;&nbsp;SparseEmbeddingResponse.cs | 稀疏向量响应 |
+| &nbsp;&nbsp;&nbsp;&nbsp;SearchResult.cs | 检索结果 |
+| &nbsp;&nbsp;&nbsp;&nbsp;OperationResult.cs | 操作结果 |
+
+
