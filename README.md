@@ -7,7 +7,7 @@
 Chat · Tools Calling · RAG · 混合检索（Dense + Sparse） · Text-to-SQL · Web API
 
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
-[![C#](https://img.shields.io/badge/C%23-14.0-239120)](https://learn.microsoft.com/dotnet/cs
+[![C#](https://img.shields.io/badge/C%23-14.0-239120)]
 [![Microsoft.Extensions.AI](https://img.shields.io/badge/Microsoft.Extensions.AI-Abstraction-blueviolet)](https://learn.microsoft.com/dotnet/ai/)
 [![Qdrant](https://img.shields.io/badge/Qdrant-VectorDB-DC382D)](https://qdrant.tech/)
 [![BGE-M3](https://img.shields.io/badge/BGE--M3-Sparse%20Vector-FF6F00)](https://huggingface.co/BAAI/bge-m3)
